@@ -1,0 +1,4 @@
+Temperature is Low & Humidity is High -> Weather is Freezing
+Temperature is Low & Humidity is ~High | Temperature is Middle & Humidity is High -> Weather is Cold
+Temperature is Middle & Humidity is ~High | Temperature is High & Humidity is Low -> Weather is Warm
+Temperature is High & Humidity is ~Low| Temperature is Giant & Humidity is ~Low -> Weather is Hot
